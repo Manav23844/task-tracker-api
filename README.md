@@ -144,3 +144,28 @@ Task payload:
   - **user**: manage only own profile and tasks
 - Sensitive values are loaded from environment variables (no hardcoded secrets).
 
+##ScreenShort on PostMan
+
+Register
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/800e0f6f-1bea-4c8c-806b-6c471e7b8ebe" />
+
+Login with Token
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/aadecdb0-71d7-4ba7-90c8-1548d70d829c" />
+
+Users
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7063a631-8fca-40b7-a81d-4a0d580cbd8d" />
+
+Tasks
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b8927e08-b941-4f67-aaa3-9797eff20a92" />
+
+Tasks Deleted Example (Put)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e851ede5-c697-4c1a-9dc0-e72f825f3c50" />
+
+Task 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/75b4b548-c3e2-45e0-b0a4-85d0607d2df6" />
+
+
+
+
+
+
